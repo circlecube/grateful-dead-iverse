@@ -5,3 +5,5 @@ dist/
 site/dist/
 site/.astro/
 docs/plans
+.cache
+media
