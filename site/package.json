@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.6",
-    "@lucide/astro": "^1.77.0",
+    "@lucide/astro": "^1.82.0",
     "astro": "^7.4.13",
     "astro-pagefind": "^2.0.1",
     "chordsheetjs": "^18.0.0",
